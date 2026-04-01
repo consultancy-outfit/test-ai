@@ -1,0 +1,33 @@
+{
+  "project": {
+    "name": "TestAi",
+    "description": "Full-stack AI model marketplace and chat platform",
+    "stack": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Anthropic API"],
+    "primaryLanguage": "typescript"
+  },
+  "preferences": {
+    "codeStyle": "no trailing comments, no docstrings unless asked, minimal abstractions",
+    "componentStyle": "functional components, server-first, client only when needed",
+    "importStyle": "use @/ alias, named imports preferred",
+    "cssFramework": "tailwind-css-v4"
+  },
+  "conventions": {
+    "gradients": "bg-linear-to-* (NOT bg-gradient-to-*)",
+    "params": "always await params/searchParams in server components",
+    "apiRoutes": "use standard Web API Request/Response",
+    "envVars": "ANTHROPIC_API_KEY in .env.local"
+  },
+  "agents": [
+    "feature-builder",
+    "api-builder",
+    "component-builder",
+    "debugger"
+  ],
+  "skills": [
+    "add-feature",
+    "add-api-route",
+    "add-page",
+    "debug-typescript",
+    "add-model"
+  ]
+}
